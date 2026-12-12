@@ -1,6 +1,6 @@
 # Contributing
 
-Ye repo public hai; maintainer owner (ViBAAN MAURYA) hai.
+Ye repo public hai; maintainer owner (ViBAAN) hai.
 
 - Issue/PR khol sakte ho; bade badlav se pehle issue me discuss karo.
 - Benchmark number badlo to raw result JSON `results/` me zaroor rakho —
