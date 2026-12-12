@@ -1,6 +1,6 @@
 # HOST AI — provenance / licence note
 
-Headline project: **HOST AI** by ViBAAN MAURYA.
+Headline project: **HOST AI** by ViBAAN.
 
 Small-print credit (lazmi, chhupana nahi): the trained HOST AI Hinglish model is a
 QLoRA fine-tune (r=16, step 4537) of the base model
