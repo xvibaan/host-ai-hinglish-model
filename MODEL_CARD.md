@@ -21,7 +21,7 @@ tags:
 
 ## Model details
 - **Name:** HOST AI Hinglish
-- **Project / author:** HOST AI by **ViBAAN MAURYA**
+- **Project / author:** HOST AI by **ViBAAN**
 - **Type:** 1.5B causal LM, QLoRA fine-tune, merged + GGUF Q4_K_M
 - **File:** `hostai-qwen-q4_k_m.gguf` (~0.99 GB)
 - **SHA256:** `29c8d3c8318dc599adb5082993beefc7f6d9d3ead19650dbcf04bf2b4bc88e25`
@@ -56,6 +56,6 @@ Small model: occasional garbled endings, weak explain answers, Devanagari
 slightly below base, identity sometimes partial, tricky math often wrong.
 
 ## Provenance / licence
-HOST AI project and this fine-tune: **ViBAAN MAURYA**. Not trained from scratch:
+HOST AI project and this fine-tune: **ViBAAN**. Not trained from scratch:
 base model **Qwen2.5-1.5B-Instruct** (`Qwen/Qwen2.5-1.5B-Instruct`),
 **Apache License 2.0**. See `NOTICE.md`. Keep provenance/licence credit with any redistribution.
