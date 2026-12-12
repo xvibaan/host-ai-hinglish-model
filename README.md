@@ -6,9 +6,9 @@
   <code>1.5B</code> · <code>GGUF Q4_K_M</code> · <code>~0.99 GB</code> · <code>Ollama / llama.cpp</code> · <code>Hinglish + Devanagari</code> · <code>Local-first</code>
 </p>
 
-### ViBAAN MAURYA ka banaya hua HOST AI model
+### ViBAAN ka banaya hua HOST AI model
 
-**HOST AI** ek chhota Hinglish assistant model hai, jise **ViBAAN MAURYA** ne
+**HOST AI** ek chhota Hinglish assistant model hai, jise **ViBAAN** ne
 apne HOST AI project ke liye train kiya hai. Ye aam Hindi/Hinglish baat-cheet,
 sawal-jawab, planning aur roz-marra ke kaam ke liye banaya gaya hai, aur aapke
 apne computer/server par **bina internet, bina kisi paid API ke** chalta hai
@@ -23,7 +23,7 @@ apne computer/server par **bina internet, bina kisi paid API ke** chalta hai
 - **Hinglish-first:** Roman Hindi + English mix ke liye khaas fine-tune; kuch Devanagari bhi.
 - **Halka:** 1.5B, Q4_K_M GGUF ~0.99 GB — aam laptop/server par CPU se chal sakta hai.
 - **Sach wale number:** 60 aur 120 benchmark alag-alag, raw JSON `results/` me, fail bhi saaf likha hai.
-- **Identity:** model apne ko HOST AI / ViBAAN MAURYA ke project ke roop me pehchanne ke liye train hua hai.
+- **Identity:** model apne ko HOST AI / ViBAAN ke project ke roop me pehchanne ke liye train hua hai.
 - **Private by default:** weights git me nahi; Release asset se milenge.
 
 ## 60-second quickstart
@@ -49,7 +49,7 @@ Bas. Baat-cheet ke liye `ollama run hostai-hinglish` chalao, bahar nikalne ke li
 | Cheez | Detail |
 |---|---|
 | Model ka naam | **HOST AI Hinglish** |
-| Banane wala | **ViBAAN MAURYA** (HOST AI project) |
+| Banane wala | **ViBAAN** (HOST AI project) |
 | Model size | 1.5B parameters, Q4_K_M quantization |
 | GGUF file | `hostai-qwen-q4_k_m.gguf` |
 | File size | 986,048,160 bytes (~0.99 GB) |
@@ -331,7 +331,7 @@ Harmful kaam rokne ke liye alag guard/approval layer rakho.
 
 ## Provenance / licence
 
-- **HOST AI** project aur ye fine-tune: **ViBAAN MAURYA**.
+- **HOST AI** project aur ye fine-tune: **ViBAAN**.
 - Base model: **Qwen2.5-1.5B-Instruct** (`Qwen/Qwen2.5-1.5B-Instruct`),
   **Apache License 2.0** ke tahat. Base ka naam aur licence chhupaya nahi
   gaya hai; detail `NOTICE.md` me hai.
@@ -354,6 +354,6 @@ Releases           — hostai-qwen-q4_k_m.gguf + adapter (release asset)
 
 ---
 
-*HOST AI — ViBAAN MAURYA ka project. Model chhota hai, par apna hai:
+*HOST AI — ViBAAN ka project. Model chhota hai, par apna hai:
 local chalta hai, Hinglish samajhta hai, aur har number sach ke saath
 likha hai — jo pass hai wo pass, jo fail hai wo fail.*
