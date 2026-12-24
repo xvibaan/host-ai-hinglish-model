@@ -93,6 +93,14 @@ CONTRIBUTING.md  Contribution notes
 benchmark NO-GO, output garbled, model not usable yet.*
 
 
+## Frequently asked questions
+
+**What is the HOST AI Hinglish Model?** It is an experimental 1.5B Hinglish (Hindi + English) QLoRA fine-tune of Qwen2.5-1.5B by ViBAAN, meant for offline GGUF use with Ollama and llama.cpp.
+
+**Can I use this Hinglish model today?** No. Its benchmark is NO-GO and the latest checked output was garbled, so it is not usable yet.
+
+**Keywords:** Hinglish LLM, Hindi English language model, small language model, QLoRA fine-tune, Qwen2.5, GGUF, Ollama, llama.cpp, offline AI, local LLM, India, ViBAAN, HOST AI.
+
 ## More open-source projects by ViBAAN
 
 - [HostCode](https://github.com/xvibaan/hostcode) — native Rust code editor, no Electron, zero telemetry
