@@ -19,6 +19,14 @@ tags:
 
 # Model Card — HOST AI Hinglish
 
+## Status — read this first
+
+- **Benchmark: NO-GO.** Latest checked generation was garbled.
+- **This model is not usable yet.** Do not use it in production, as a
+  router, or as a safety layer, and do not rely on its answers.
+- A new model must pass a fresh held-out benchmark and receive owner
+  approval before it is described as usable. See `README.md`.
+
 ## Model details
 - **Name:** HOST AI Hinglish
 - **Project / author:** HOST AI by **ViBAAN**
@@ -29,9 +37,10 @@ tags:
 - **Runtime:** Ollama or any GGUF loader (llama.cpp etc.), local/offline
 
 ## Intended use
-Local Hinglish chat, Q&A, planning and everyday assistance on your own
-computer/server, without a paid API. Good for privacy-sensitive, offline,
-lightweight use.
+Experimental evaluation only, on your own computer/server, without a
+paid API. The intended direction is local Hinglish chat, Q&A, planning
+and everyday assistance — but per the status above, the current model
+is not usable for that yet.
 
 ## Out of scope
 - Not a large frontier model; do not expect deep reasoning.
@@ -49,7 +58,7 @@ lightweight use.
 ## Benchmark (honest, separate sets)
 - 60 questions: **44/60** (base 33/60) — safety gate FAIL (refusal 5/7).
 - 120 held-out questions: **69/120** (base 56/120) — identity/safety/explain gate FAIL.
-- Full tables and raw JSON: README + `results/`. The two scores are never merged.
+- Full tables: `README.md`. The two scores are never merged.
 
 ## Limitations
 Small model: occasional garbled endings, weak explain answers, Devanagari
